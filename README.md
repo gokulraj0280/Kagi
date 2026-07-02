@@ -137,7 +137,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Gokulraj**
 
-- GitHub: [@gokulraj0280.git]()
+- GitHub: (https://github.com/gokulraj0280)
 
 ## 🤝 Contributing
 
