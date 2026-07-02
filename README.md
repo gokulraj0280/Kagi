@@ -135,9 +135,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Ajaykannan**
+**Gokulraj**
 
-- GitHub: [@Ajaykannagit](https://github.com/Ajaykannagit)
+- GitHub: [@gokulraj0280.git]()
 
 ## 🤝 Contributing
 
